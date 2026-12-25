@@ -1,0 +1,31 @@
+# Terraform state and local files: never commit these
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl.bak
+crash.log
+crash.*.log
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Kubernetes credentials and local cluster files
+kubeconfig
+*.kubeconfig
+
+# Signing keys and secrets
+*.key
+*.pem
+cosign.key
+.env
+.env.*
+
+# OS and editor files
+.DS_Store
+.vscode/
+.idea/
